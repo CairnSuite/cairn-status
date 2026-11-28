@@ -1,5 +1,5 @@
 {
- "last_commit": 1795871401,
+ "last_commit": 1795875001,
  "services": {
   "backend": {
    "fails": 0,
@@ -7,22 +7,22 @@
    "up": true
   },
   "mycairn": {
-   "fails": 149,
+   "fails": 161,
    "issue": 5,
    "up": false
   },
   "operations": {
-   "fails": 149,
+   "fails": 161,
    "issue": 3,
    "up": false
   },
   "recruit": {
-   "fails": 149,
+   "fails": 161,
    "issue": 4,
    "up": false
   },
   "website": {
-   "fails": 149,
+   "fails": 161,
    "issue": 2,
    "up": false
   }
