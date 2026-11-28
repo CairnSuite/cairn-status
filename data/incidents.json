@@ -1,33 +1,33 @@
 [
  {
-  "closed": null,
+  "closed": "2026-11-28T17:55:09Z",
   "number": 5,
   "opened": "2026-11-28T01:05:06Z",
-  "state": "open",
+  "state": "closed",
   "title": "My Cairn down",
   "url": "https://github.com/CairnSuite/cairn-status/issues/5"
  },
  {
-  "closed": null,
+  "closed": "2026-11-28T17:55:07Z",
   "number": 4,
   "opened": "2026-11-28T01:05:05Z",
-  "state": "open",
+  "state": "closed",
   "title": "Recruit down",
   "url": "https://github.com/CairnSuite/cairn-status/issues/4"
  },
  {
-  "closed": null,
+  "closed": "2026-11-28T17:55:04Z",
   "number": 3,
   "opened": "2026-11-28T01:05:03Z",
-  "state": "open",
+  "state": "closed",
   "title": "Operations down",
   "url": "https://github.com/CairnSuite/cairn-status/issues/3"
  },
  {
-  "closed": null,
+  "closed": "2026-11-28T17:55:01Z",
   "number": 2,
   "opened": "2026-11-28T01:05:02Z",
-  "state": "open",
+  "state": "closed",
   "title": "Website down",
   "url": "https://github.com/CairnSuite/cairn-status/issues/2"
  }
