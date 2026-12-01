@@ -67,8 +67,8 @@
   },
   "2026-12-01": {
    "failed": 0,
-   "runs": 10,
-   "worst_ms": 343
+   "runs": 22,
+   "worst_ms": 1451
   }
  },
  "mycairn": {
@@ -139,7 +139,7 @@
   },
   "2026-12-01": {
    "failed": 0,
-   "runs": 10,
+   "runs": 22,
    "worst_ms": 472
   }
  },
@@ -211,8 +211,8 @@
   },
   "2026-12-01": {
    "failed": 0,
-   "runs": 10,
-   "worst_ms": 356
+   "runs": 22,
+   "worst_ms": 383
   }
  },
  "recruit": {
@@ -283,8 +283,8 @@
   },
   "2026-12-01": {
    "failed": 0,
-   "runs": 10,
-   "worst_ms": 467
+   "runs": 22,
+   "worst_ms": 472
   }
  },
  "website": {
@@ -355,8 +355,8 @@
   },
   "2026-12-01": {
    "failed": 0,
-   "runs": 10,
-   "worst_ms": 473
+   "runs": 22,
+   "worst_ms": 505
   }
  }
 }
