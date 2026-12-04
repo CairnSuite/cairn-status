@@ -1,10 +1,10 @@
 {
- "last_commit": 1796380512,
+ "last_commit": 1796380801,
  "services": {
   "backend": {
-   "fails": 1,
+   "fails": 0,
    "issue": null,
-   "up": false
+   "up": true
   },
   "mycairn": {
    "fails": 0,
