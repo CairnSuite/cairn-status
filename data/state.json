@@ -1,5 +1,5 @@
 {
- "last_commit": 1796921711,
+ "last_commit": 1796922001,
  "services": {
   "backend": {
    "fails": 0,
@@ -17,9 +17,9 @@
    "up": true
   },
   "recruit": {
-   "fails": 1,
+   "fails": 0,
    "issue": null,
-   "up": false
+   "up": true
   },
   "website": {
    "fails": 0,
