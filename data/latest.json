@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-15T02:55:00+00:00",
+ "checked_at": "2026-12-15T04:00:01+00:00",
  "order": [
   "website",
   "operations",
@@ -8,7 +8,7 @@
  ],
  "services": {
   "backend": {
-   "ms": 72,
+   "ms": 158,
    "name": "Backend",
    "up": true
   },
@@ -18,17 +18,17 @@
    "up": true
   },
   "operations": {
-   "ms": 298,
+   "ms": 141,
    "name": "Operations",
    "up": true
   },
   "recruit": {
-   "ms": 166,
+   "ms": 153,
    "name": "Recruit",
    "up": true
   },
   "website": {
-   "ms": 124,
+   "ms": 127,
    "name": "Website",
    "up": true
   }
