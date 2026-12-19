@@ -157,7 +157,7 @@
   },
   "2026-12-19": {
    "failed": 0,
-   "runs": 17,
+   "runs": 30,
    "worst_ms": 346
   }
  },
@@ -319,8 +319,8 @@
   },
   "2026-12-19": {
    "failed": 0,
-   "runs": 17,
-   "worst_ms": 345
+   "runs": 30,
+   "worst_ms": 447
   }
  },
  "operations": {
@@ -481,8 +481,8 @@
   },
   "2026-12-19": {
    "failed": 0,
-   "runs": 17,
-   "worst_ms": 281
+   "runs": 30,
+   "worst_ms": 361
   }
  },
  "recruit": {
@@ -643,8 +643,8 @@
   },
   "2026-12-19": {
    "failed": 0,
-   "runs": 17,
-   "worst_ms": 272
+   "runs": 30,
+   "worst_ms": 454
   }
  },
  "website": {
@@ -805,8 +805,8 @@
   },
   "2026-12-19": {
    "failed": 0,
-   "runs": 17,
-   "worst_ms": 326
+   "runs": 30,
+   "worst_ms": 343
   }
  }
 }
