@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19T21:35:00+00:00",
+ "checked_at": "2026-12-19T22:35:00+00:00",
  "order": [
   "website",
   "operations",
@@ -8,27 +8,27 @@
  ],
  "services": {
   "backend": {
-   "ms": 154,
+   "ms": 157,
    "name": "Backend",
    "up": true
   },
   "mycairn": {
-   "ms": 334,
+   "ms": 237,
    "name": "My Cairn",
    "up": true
   },
   "operations": {
-   "ms": 235,
+   "ms": 224,
    "name": "Operations",
    "up": true
   },
   "recruit": {
-   "ms": 201,
+   "ms": 185,
    "name": "Recruit",
    "up": true
   },
   "website": {
-   "ms": 176,
+   "ms": 191,
    "name": "Website",
    "up": true
   }
